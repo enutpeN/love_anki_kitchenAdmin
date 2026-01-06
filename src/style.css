@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 全局主题色变量 */
+:root {
+  /* 主题色 */
+  --el-color-primary: #5b8ff9;
+  --el-color-primary-light-3: #8db3fb;
+  --el-color-primary-light-5: #abd4fc;
+  --el-color-primary-light-7: #c9e0fd;
+  --el-color-primary-light-8: #d9e9fd;
+  --el-color-primary-light-9: #e9f4fe;
+  --el-color-primary-dark-2: #4972c7;
+  
+  /* 主题色透明度变体 */
+  --theme-color-alpha-10: rgba(91, 143, 249, 0.1);
+  --theme-color-alpha-15: rgba(91, 143, 249, 0.15);
+  --theme-color-alpha-20: rgba(91, 143, 249, 0.2);
+  --theme-color-alpha-30: rgba(91, 143, 249, 0.3);
+  --theme-color-alpha-40: rgba(91, 143, 249, 0.4);
+  --theme-color-alpha-50: rgba(91, 143, 249, 0.5);
+  
+  /* 主题色变化过渡 */
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
+
